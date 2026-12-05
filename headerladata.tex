@@ -150,6 +150,8 @@ showstringspaces=false
 %%%%%%%%%%%%%%%%%%%%
 
 \ifx \ntrim \undefined
+  % 1in margins on all sides: the usual research-paper layout (arXiv, AMS/APS preprints)
+  \usepackage[margin=1in]{geometry}
 \else
   \usepackage{geometry}
   \geometry{
