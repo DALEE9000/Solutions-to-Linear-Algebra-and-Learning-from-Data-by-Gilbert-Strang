@@ -163,6 +163,10 @@ showstringspaces=false
   }
 \fi
 
+% fancyhdr fixed \headwidth at the old text width when \pagestyle ran above;
+% reset it so the header rule and page number span the new text block
+\AtBeginDocument{\setlength{\headwidth}{\textwidth}}
+
 % maketitle statement
 \title{}
 \ifx \nisofficial \undefined
